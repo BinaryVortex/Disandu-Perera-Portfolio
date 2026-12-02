@@ -58,7 +58,7 @@ View the live portfolio at: [https://binaryvortex.github.io/Disandu-Perera-Portf
 
 ## 📸 Screenshots
 
-![Portfolio Screenshot](Screenshot%202025-03-15%20015908.png)
+![Portfolio Screenshot](logo.png)
 
 ## 📁 Project Structure
 
