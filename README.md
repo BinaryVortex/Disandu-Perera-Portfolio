@@ -1,3 +1,7 @@
+<div align="center">
+<img src="logo.png" alt="FUTURA Logo" width="1000"/>
+</div>
+
 # Disandu Perera Portfolio
 
 A modern, interactive portfolio website showcasing my skills, projects, and experience as a Full Stack Developer and UI/UX Designer. Built with HTML, CSS, JavaScript, and Three.js for an immersive 3D experience.
